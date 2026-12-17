@@ -1,7 +1,7 @@
-// Otomatik oluşturulan canlı veri deposu (Sync: 2026-12-17T02:09:31.300Z)
+// Otomatik oluşturulan canlı veri deposu (Sync: 2026-12-17T10:52:23.895Z)
 export const LIVE_POSTINGS_DATA = {
-  "timestamp": "2026-12-17T02:09:31.287Z",
-  "lastUpdatedFormatted": "17 Aralık 2026 02:09 (Canlı Veri Akışı)",
+  "timestamp": "2026-12-17T10:52:23.878Z",
+  "lastUpdatedFormatted": "17 Aralık 2026 10:52 (Canlı Veri Akışı)",
   "totalCount": 198,
   "universityCount": 182,
   "liseCount": 16,
@@ -1642,19 +1642,20 @@ export const LIVE_POSTINGS_DATA = {
     },
     {
       "id": "memurlar-87271",
-      "title": "Hazine ve Maliye Bakanlığı 100 Personel Alacak",
-      "institution": "Hazine ve Maliye Bakanlığı",
-      "institutionCode": "HAZINEVE",
+      "title": "VDK, 100 vergi müfettiş yardımcısı alacak",
+      "institution": "VDK, 100",
+      "institutionCode": "VDK100",
       "logo": "🏛️",
       "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 100,
+      "category": "Bakanlık & Uzmanlık",
+      "quota": 1,
       "educationLevel": "Lisans",
       "kpssScoreTypes": [
-        "KPSS P3"
+        "KPSS P3",
+        "KPSS A Grubu (P1-P48)"
       ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
+      "minScore": 75,
+      "contractType": "Kariyer Meslek (A Grubu)",
       "cities": [
         "Ankara",
         "İstanbul"
@@ -1664,7 +1665,7 @@ export const LIVE_POSTINGS_DATA = {
       "dateRangeDisplay": "Ekim 2026 Alımı",
       "sourceId": "memurlar-net",
       "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87271/hazine-ve-maliye-bakanligi-100-personel-alacak.html",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87271/vdk-100-vergi-mufettis-yardimcisi-alacak.html",
       "qualificationCodes": [
         "4001"
       ],
@@ -1674,13 +1675,13 @@ export const LIVE_POSTINGS_DATA = {
       ],
       "specialConditions": [
         "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
+        "KPSS asgari taban puanı: 75"
       ],
       "status": "Aktif",
-      "featured": true,
+      "featured": false,
       "isLive": true,
       "verifiedOfficial": true,
-      "description": "Hazine ve Maliye Bakanlığı personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+      "description": "VDK, 100 personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
       "id": "memurlar-87208",
@@ -2022,45 +2023,47 @@ export const LIVE_POSTINGS_DATA = {
       "description": "Hacettepe Üniversitesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
-      "id": "memurlar-87277",
-      "title": "Mersin Büyükşehir Belediyesi 40 İtfaiye Eri Alacak",
-      "institution": "Mersin Büyükşehir Belediyesi",
-      "institutionCode": "MERSINBY",
-      "logo": "🏢",
+      "id": "memurlar-87279",
+      "title": "İstanbul Kadıköy Belediyesi 31 zabıta memuru alacak",
+      "institution": "İstanbul Kadıköy Belediyesi",
+      "institutionCode": "STANBULK",
+      "logo": "⚖️",
       "tier": "university",
-      "category": "Belediye & Yerel Yönetim",
-      "quota": 1,
-      "educationLevel": "Lisans",
+      "category": "Adalet & Hukuk",
+      "quota": 31,
+      "educationLevel": "Ön Lisans & Lisans",
       "kpssScoreTypes": [
+        "KPSS P93",
         "KPSS P3"
       ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
+      "minScore": 65,
+      "contractType": "Kadrolu Memur (657)",
       "cities": [
-        "Mersin"
+        "İstanbul"
       ],
       "publishDate": "2026-10-10",
       "deadline": "2026-10-28",
       "dateRangeDisplay": "Ekim 2026 Alımı",
       "sourceId": "memurlar-net",
       "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87277/mersin-buyuksehir-belediyesi-40-itfaiye-eri-alacak.html",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87279/istanbul-kadikoy-belediyesi-31-zabita-memuru-alacak.html",
       "qualificationCodes": [
+        "3001",
         "4001"
       ],
       "requiredDepartments": [
-        "Lisans Mezuniyeti",
+        "Ön Lisans & Lisans Mezuniyeti",
         "İlgili Bölümler"
       ],
       "specialConditions": [
         "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
+        "KPSS asgari taban puanı: 65"
       ],
       "status": "Aktif",
-      "featured": false,
+      "featured": true,
       "isLive": true,
       "verifiedOfficial": true,
-      "description": "Mersin Büyükşehir Belediyesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+      "description": "İstanbul Kadıköy Belediyesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
       "id": "memurlar-87278",
