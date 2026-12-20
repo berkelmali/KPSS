@@ -1,7 +1,7 @@
-// Otomatik oluşturulan canlı veri deposu (Sync: 2026-12-20T15:39:04.858Z)
+// Otomatik oluşturulan canlı veri deposu (Sync: 2026-12-20T19:53:54.280Z)
 export const LIVE_POSTINGS_DATA = {
-  "timestamp": "2026-12-20T15:39:04.842Z",
-  "lastUpdatedFormatted": "20 Aralık 2026 15:39 (Canlı Veri Akışı)",
+  "timestamp": "2026-12-20T19:53:54.265Z",
+  "lastUpdatedFormatted": "20 Aralık 2026 19:53 (Canlı Veri Akışı)",
   "totalCount": 136,
   "universityCount": 136,
   "liseCount": 0,
@@ -1185,6 +1185,48 @@ export const LIVE_POSTINGS_DATA = {
       "description": "ORTA ANADOLU KALKINMA AJANSI resmi kamu personel alım ilanıdır. Başvuru süresi: 12 Ekim - 26 Ekim."
     },
     {
+      "id": "memurlar-87300",
+      "title": "PAEM 8. d&#xF6;nem sivil kaynakl&#x131; ilan: 75 komiser yard&#x131;mc&#x131;s&#x131; al&#x131;nacak",
+      "institution": "PAEM 8.",
+      "institutionCode": "PAEM8",
+      "logo": "🏛️",
+      "tier": "university",
+      "category": "İdari & Büro",
+      "quota": 1,
+      "educationLevel": "Lisans",
+      "kpssScoreTypes": [
+        "KPSS P3"
+      ],
+      "minScore": 70,
+      "contractType": "4/B Sözleşmeli",
+      "cities": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "publishDate": "2026-10-10",
+      "deadline": "2026-10-28",
+      "dateRangeDisplay": "Ekim 2026 Alımı",
+      "sourceId": "memurlar-net",
+      "sourceName": "Memurlar.net İlan",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87300/paem-8-donem-sivil-kaynakli-ilan-75-komiser-yardimcisi-alinacak.html",
+      "qualificationCodes": [
+        "4001"
+      ],
+      "requiredDepartments": [
+        "Lisans Mezuniyeti",
+        "İlgili Bölümler"
+      ],
+      "specialConditions": [
+        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
+        "KPSS asgari taban puanı: 70"
+      ],
+      "status": "Aktif",
+      "featured": false,
+      "isLive": true,
+      "verifiedOfficial": true,
+      "description": "PAEM 8. personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+    },
+    {
       "id": "memurlar-87279",
       "title": "&#x130;stanbul Kad&#x131;k&#xF6;y Belediyesi 31 zab&#x131;ta memuru alacak",
       "institution": "&#x130;stanbul Kad&#x131;k&#xF6;y",
@@ -1901,49 +1943,6 @@ export const LIVE_POSTINGS_DATA = {
       "description": "Alanya Alaaddin personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
-      "id": "memurlar-87176",
-      "title": "Tar&#x131;m ve Orman Bakanl&#x131;&#x11F;&#x131; 24 Uzman Yard&#x131;mc&#x131;s&#x131; Alacak",
-      "institution": "Tar&#x131;m ve",
-      "institutionCode": "TARX131",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "Bakanlık & Uzmanlık",
-      "quota": 24,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3",
-        "KPSS A Grubu (P1-P48)"
-      ],
-      "minScore": 75,
-      "contractType": "Kariyer Meslek (A Grubu)",
-      "cities": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87176/tarim-ve-orman-bakanligi-24-uzman-yardimcisi-alacak.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 75"
-      ],
-      "status": "Aktif",
-      "featured": true,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "Tar&#x131;m ve personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
       "id": "memurlar-87299",
       "title": "Tunceli Gemi&#x15F;gezek Belediyesi 2 &#x130;&#x15F;&#xE7;i Alacak",
       "institution": "Tunceli Gemi&#x15F;gezek",
@@ -2399,48 +2398,6 @@ export const LIVE_POSTINGS_DATA = {
       "description": "K&#x131;r&#x15F;ehir Boztepe personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
-      "id": "memurlar-87288",
-      "title": "Tar&#x131;m ve Orman Bakanl&#x131;&#x11F;&#x131; 3 s&#xF6;zle&#x15F;meli gemi adam&#x131; alacak",
-      "institution": "Tar&#x131;m ve",
-      "institutionCode": "TARX131",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87288/tarim-ve-orman-bakanligi-3-sozlesmeli-gemi-adami-alacak.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "Tar&#x131;m ve personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
       "id": "memurlar-87287",
       "title": "Konya Yunak Belediyesi 1 &#x130;&#x15F;&#xE7;i Alacak",
       "institution": "Konya Yunak Belediyesi",
@@ -2858,6 +2815,48 @@ export const LIVE_POSTINGS_DATA = {
       "isLive": true,
       "verifiedOfficial": true,
       "description": "Merkezi Finans personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+    },
+    {
+      "id": "memurlar-87288",
+      "title": "Tar&#x131;m ve Orman Bakanl&#x131;&#x11F;&#x131; 3 s&#xF6;zle&#x15F;meli gemi adam&#x131; alacak",
+      "institution": "Tar&#x131;m ve",
+      "institutionCode": "TARX131",
+      "logo": "🏛️",
+      "tier": "university",
+      "category": "İdari & Büro",
+      "quota": 1,
+      "educationLevel": "Lisans",
+      "kpssScoreTypes": [
+        "KPSS P3"
+      ],
+      "minScore": 70,
+      "contractType": "4/B Sözleşmeli",
+      "cities": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "publishDate": "2026-10-10",
+      "deadline": "2026-10-28",
+      "dateRangeDisplay": "Ekim 2026 Alımı",
+      "sourceId": "memurlar-net",
+      "sourceName": "Memurlar.net İlan",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87288/tarim-ve-orman-bakanligi-3-sozlesmeli-gemi-adami-alacak.html",
+      "qualificationCodes": [
+        "4001"
+      ],
+      "requiredDepartments": [
+        "Lisans Mezuniyeti",
+        "İlgili Bölümler"
+      ],
+      "specialConditions": [
+        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
+        "KPSS asgari taban puanı: 70"
+      ],
+      "status": "Aktif",
+      "featured": false,
+      "isLive": true,
+      "verifiedOfficial": true,
+      "description": "Tar&#x131;m ve personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
       "id": "memurlar-87272",
