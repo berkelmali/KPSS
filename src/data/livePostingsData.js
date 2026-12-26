@@ -1,7 +1,7 @@
-// Otomatik oluşturulan canlı veri deposu (Sync: 2026-12-26T10:53:44.915Z)
+// Otomatik oluşturulan canlı veri deposu (Sync: 2026-12-26T20:00:12.629Z)
 export const LIVE_POSTINGS_DATA = {
-  "timestamp": "2026-12-26T10:53:44.903Z",
-  "lastUpdatedFormatted": "26 Aralık 2026 10:53 (Canlı Veri Akışı)",
+  "timestamp": "2026-12-26T20:00:12.617Z",
+  "lastUpdatedFormatted": "26 Aralık 2026 20:00 (Canlı Veri Akışı)",
   "totalCount": 162,
   "universityCount": 162,
   "liseCount": 0,
