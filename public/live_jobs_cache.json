@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-29T12:14:16.483Z",
-  "lastUpdatedFormatted": "29 Aralık 2026 12:14 (Canlı Veri Akışı)",
-  "totalCount": 151,
-  "universityCount": 151,
+  "timestamp": "2026-12-29T22:06:36.415Z",
+  "lastUpdatedFormatted": "29 Aralık 2026 22:06 (Canlı Veri Akışı)",
+  "totalCount": 145,
+  "universityCount": 145,
   "liseCount": 0,
   "sources": {
     "sbb": {
@@ -13,7 +13,7 @@
     },
     "memurlar": {
       "name": "Memurlar.net KPSS & Kamu (12 Kategori)",
-      "count": 43,
+      "count": 37,
       "status": "ONLINE",
       "url": "https://ilan.memurlar.net/"
     },
@@ -1184,6 +1184,219 @@
       "description": "ORTA ANADOLU KALKINMA AJANSI resmi kamu personel alım ilanıdır. Başvuru süresi: 12 Ekim - 26 Ekim."
     },
     {
+      "id": "memurlar-87423",
+      "title": "Ticaret Bakanl&#x131;&#x11F;&#x131; 245 Personel Alacak",
+      "institution": "Ticaret Bakanl&#x131;&#x11F;&#x131;",
+      "institutionCode": "TICARETBA",
+      "logo": "🏛️",
+      "tier": "university",
+      "category": "İdari & Büro",
+      "quota": 245,
+      "educationLevel": "Lisans",
+      "kpssScoreTypes": [
+        "KPSS P3"
+      ],
+      "minScore": 70,
+      "contractType": "4/B Sözleşmeli",
+      "cities": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "publishDate": "2026-10-10",
+      "deadline": "2026-10-28",
+      "dateRangeDisplay": "Ekim 2026 Alımı",
+      "sourceId": "memurlar-net",
+      "sourceName": "Memurlar.net İlan",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87423/ticaret-bakanligi-245-personel-alacak.html",
+      "qualificationCodes": [
+        "4001"
+      ],
+      "requiredDepartments": [
+        "Lisans Mezuniyeti",
+        "İlgili Bölümler"
+      ],
+      "specialConditions": [
+        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
+        "KPSS asgari taban puanı: 70"
+      ],
+      "status": "Aktif",
+      "featured": true,
+      "isLive": true,
+      "verifiedOfficial": true,
+      "description": "Ticaret Bakanl&#x131;&#x11F;&#x131; personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+    },
+    {
+      "id": "memurlar-87422",
+      "title": "T&#xFC;rk Patent ve Marka Kurumu 18 S&#x131;nai M&#xFC;lkiyet Uzman Yard&#x131;mc&#x131;s&#x131; Alacak",
+      "institution": "T&#xFC;rk Patent",
+      "institutionCode": "TXFCRK",
+      "logo": "🏛️",
+      "tier": "university",
+      "category": "Bakanlık & Uzmanlık",
+      "quota": 1,
+      "educationLevel": "Lisans",
+      "kpssScoreTypes": [
+        "KPSS P3",
+        "KPSS A Grubu (P1-P48)"
+      ],
+      "minScore": 75,
+      "contractType": "Kariyer Meslek (A Grubu)",
+      "cities": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "publishDate": "2026-10-10",
+      "deadline": "2026-10-28",
+      "dateRangeDisplay": "Ekim 2026 Alımı",
+      "sourceId": "memurlar-net",
+      "sourceName": "Memurlar.net İlan",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87422/turk-patent-ve-marka-kurumu-18-sinai-mulkiyet-uzman-yardimcisi-alacak.html",
+      "qualificationCodes": [
+        "4001"
+      ],
+      "requiredDepartments": [
+        "Lisans Mezuniyeti",
+        "İlgili Bölümler"
+      ],
+      "specialConditions": [
+        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
+        "KPSS asgari taban puanı: 75"
+      ],
+      "status": "Aktif",
+      "featured": false,
+      "isLive": true,
+      "verifiedOfficial": true,
+      "description": "T&#xFC;rk Patent personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+    },
+    {
+      "id": "memurlar-87421",
+      "title": "G&#xFC;ney Ege Kalk&#x131;nma Ajans&#x131; 3 Uzman Personel Alacak",
+      "institution": "G&#xFC;ney Ege",
+      "institutionCode": "GXFCNEY",
+      "logo": "🏛️",
+      "tier": "university",
+      "category": "Bakanlık & Uzmanlık",
+      "quota": 3,
+      "educationLevel": "Lisans",
+      "kpssScoreTypes": [
+        "KPSS P3",
+        "KPSS A Grubu (P1-P48)"
+      ],
+      "minScore": 75,
+      "contractType": "Kariyer Meslek (A Grubu)",
+      "cities": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "publishDate": "2026-10-10",
+      "deadline": "2026-10-28",
+      "dateRangeDisplay": "Ekim 2026 Alımı",
+      "sourceId": "memurlar-net",
+      "sourceName": "Memurlar.net İlan",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87421/guney-ege-kalkinma-ajansi-3-uzman-personel-alacak.html",
+      "qualificationCodes": [
+        "4001"
+      ],
+      "requiredDepartments": [
+        "Lisans Mezuniyeti",
+        "İlgili Bölümler"
+      ],
+      "specialConditions": [
+        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
+        "KPSS asgari taban puanı: 75"
+      ],
+      "status": "Aktif",
+      "featured": false,
+      "isLive": true,
+      "verifiedOfficial": true,
+      "description": "G&#xFC;ney Ege personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+    },
+    {
+      "id": "memurlar-87425",
+      "title": "Milli Savunma Bakanl&#x131;&#x11F;&#x131; 68 Uzman Yard&#x131;mc&#x131;s&#x131; Alacak",
+      "institution": "Milli Savunma",
+      "institutionCode": "MILLISAVU",
+      "logo": "🏛️",
+      "tier": "university",
+      "category": "Bakanlık & Uzmanlık",
+      "quota": 68,
+      "educationLevel": "Lisans",
+      "kpssScoreTypes": [
+        "KPSS P3",
+        "KPSS A Grubu (P1-P48)"
+      ],
+      "minScore": 75,
+      "contractType": "Kariyer Meslek (A Grubu)",
+      "cities": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "publishDate": "2026-10-10",
+      "deadline": "2026-10-28",
+      "dateRangeDisplay": "Ekim 2026 Alımı",
+      "sourceId": "memurlar-net",
+      "sourceName": "Memurlar.net İlan",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87425/milli-savunma-bakanligi-uzman-yardimcisi-alim-ilani.html",
+      "qualificationCodes": [
+        "4001"
+      ],
+      "requiredDepartments": [
+        "Lisans Mezuniyeti",
+        "İlgili Bölümler"
+      ],
+      "specialConditions": [
+        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
+        "KPSS asgari taban puanı: 75"
+      ],
+      "status": "Aktif",
+      "featured": true,
+      "isLive": true,
+      "verifiedOfficial": true,
+      "description": "Milli Savunma personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+    },
+    {
+      "id": "memurlar-87424",
+      "title": "Sa&#x11F;l&#x131;k Bakanl&#x131;&#x11F;&#x131; 29.061 S&#xF6;zle&#x15F;meli Personel Alacak",
+      "institution": "Sa&#x11F;l&#x131;k Bakanl&#x131;&#x11F;&#x131;",
+      "institutionCode": "SAX11FL",
+      "logo": "🏛️",
+      "tier": "university",
+      "category": "İdari & Büro",
+      "quota": 1,
+      "educationLevel": "Lisans",
+      "kpssScoreTypes": [
+        "KPSS P3"
+      ],
+      "minScore": 70,
+      "contractType": "4/B Sözleşmeli",
+      "cities": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "publishDate": "2026-10-10",
+      "deadline": "2026-10-28",
+      "dateRangeDisplay": "Ekim 2026 Alımı",
+      "sourceId": "memurlar-net",
+      "sourceName": "Memurlar.net İlan",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87424/saglik-bakanligi-29-061-sozlesmeli-personel-alacak.html",
+      "qualificationCodes": [
+        "4001"
+      ],
+      "requiredDepartments": [
+        "Lisans Mezuniyeti",
+        "İlgili Bölümler"
+      ],
+      "specialConditions": [
+        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
+        "KPSS asgari taban puanı: 70"
+      ],
+      "status": "Aktif",
+      "featured": false,
+      "isLive": true,
+      "verifiedOfficial": true,
+      "description": "Sa&#x11F;l&#x131;k Bakanl&#x131;&#x11F;&#x131; personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+    },
+    {
       "id": "memurlar-87400",
       "title": "Hazine ve Maliye Bakanl&#x131;&#x11F;&#x131; 74 Uzman Yard&#x131;mc&#x131;s&#x131; Alacak",
       "institution": "Hazine ve",
@@ -1735,13 +1948,13 @@
       "description": "&#xC7;evre, &#x15E;ehircilik personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
-      "id": "memurlar-87352",
-      "title": "Tekirda&#x11F; B&#xFC;y&#xFC;k&#x15F;ehir Belediyesi 12 m&#xFC;hendis alacak",
-      "institution": "Tekirda&#x11F; B&#xFC;y&#xFC;k&#x15F;ehir",
-      "institutionCode": "TEKIRDAX",
-      "logo": "🏢",
+      "id": "memurlar-87420",
+      "title": "Hacettepe &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi ve Eleman&#x131; Al&#x131;m &#x130;lan&#x131;",
+      "institution": "Hacettepe &#xDC;niversitesi",
+      "institutionCode": "HACETTEPE",
+      "logo": "🏛️",
       "tier": "university",
-      "category": "Belediye & Yerel Yönetim",
+      "category": "İdari & Büro",
       "quota": 1,
       "educationLevel": "Lisans",
       "kpssScoreTypes": [
@@ -1758,7 +1971,7 @@
       "dateRangeDisplay": "Ekim 2026 Alımı",
       "sourceId": "memurlar-net",
       "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87352/tekirdag-buyuksehir-belediyesi-12-muhendis-alacak.html",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87420/hacettepe-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
       "qualificationCodes": [
         "4001"
       ],
@@ -1774,12 +1987,54 @@
       "featured": false,
       "isLive": true,
       "verifiedOfficial": true,
-      "description": "Tekirda&#x11F; B&#xFC;y&#xFC;k&#x15F;ehir personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+      "description": "Hacettepe &#xDC;niversitesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
-      "id": "memurlar-87316",
-      "title": "Sa&#x11F;l&#x131;k Bakanl&#x131;&#x11F;&#x131; 8.939 &#x130;&#x15F;&#xE7;i Alacak",
-      "institution": "Sa&#x11F;l&#x131;k Bakanl&#x131;&#x11F;&#x131;",
+      "id": "memurlar-87419",
+      "title": "&#x130;skenderun Teknik &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi ve Eleman&#x131; Al&#x131;m &#x130;lan&#x131;.",
+      "institution": "&#x130;skenderun Teknik",
+      "institutionCode": "X130SKE",
+      "logo": "🏛️",
+      "tier": "university",
+      "category": "İdari & Büro",
+      "quota": 1,
+      "educationLevel": "Lisans",
+      "kpssScoreTypes": [
+        "KPSS P3"
+      ],
+      "minScore": 70,
+      "contractType": "4/B Sözleşmeli",
+      "cities": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "publishDate": "2026-10-10",
+      "deadline": "2026-10-28",
+      "dateRangeDisplay": "Ekim 2026 Alımı",
+      "sourceId": "memurlar-net",
+      "sourceName": "Memurlar.net İlan",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87419/iskenderun-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "qualificationCodes": [
+        "4001"
+      ],
+      "requiredDepartments": [
+        "Lisans Mezuniyeti",
+        "İlgili Bölümler"
+      ],
+      "specialConditions": [
+        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
+        "KPSS asgari taban puanı: 70"
+      ],
+      "status": "Aktif",
+      "featured": false,
+      "isLive": true,
+      "verifiedOfficial": true,
+      "description": "&#x130;skenderun Teknik personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+    },
+    {
+      "id": "memurlar-87418",
+      "title": "Sa&#x11F;l&#x131;k Bilimleri &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi ve Eleman&#x131; Al&#x131;m &#x130;lan&#x131;",
+      "institution": "Sa&#x11F;l&#x131;k Bilimleri",
       "institutionCode": "SAX11FL",
       "logo": "🏛️",
       "tier": "university",
@@ -1800,7 +2055,7 @@
       "dateRangeDisplay": "Ekim 2026 Alımı",
       "sourceId": "memurlar-net",
       "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87316/saglik-bakanligi-8-939-i-sci-alacak.html",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87418/saglik-bilimleri-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
       "qualificationCodes": [
         "4001"
       ],
@@ -1816,13 +2071,13 @@
       "featured": false,
       "isLive": true,
       "verifiedOfficial": true,
-      "description": "Sa&#x11F;l&#x131;k Bakanl&#x131;&#x11F;&#x131; personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+      "description": "Sa&#x11F;l&#x131;k Bilimleri personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
-      "id": "memurlar-87307",
-      "title": "Vak&#x131;flar Genel M&#xFC;d&#xFC;rl&#xFC;&#x11F;&#xFC; 8 m&#xFC;fetti&#x15F; yard&#x131;mc&#x131;s&#x131; alacak",
-      "institution": "Vak&#x131;flar Genel",
-      "institutionCode": "VAKX131",
+      "id": "memurlar-87417",
+      "title": "Orta Do&#x11F;u Teknik &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi Al&#x131;m &#x130;lan&#x131;",
+      "institution": "Orta Do&#x11F;u",
+      "institutionCode": "ORTADOX",
       "logo": "🏛️",
       "tier": "university",
       "category": "İdari & Büro",
@@ -1842,7 +2097,7 @@
       "dateRangeDisplay": "Ekim 2026 Alımı",
       "sourceId": "memurlar-net",
       "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87307/vakiflar-genel-mudurlugu-8-mufettis-yardimcisi-alacak.html",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87417/orta-dogu-teknik-universitesi-ogretim-uyesi-alim-ilani.html",
       "qualificationCodes": [
         "4001"
       ],
@@ -1858,13 +2113,13 @@
       "featured": false,
       "isLive": true,
       "verifiedOfficial": true,
-      "description": "Vak&#x131;flar Genel personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+      "description": "Orta Do&#x11F;u personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
-      "id": "memurlar-87306",
-      "title": "Kapadokya Alan Ba&#x15F;kanl&#x131;&#x11F;&#x131; 15 s&#xFC;rekli i&#x15F;&#xE7;i alacak",
-      "institution": "Kapadokya Alan",
-      "institutionCode": "KAPADOKYA",
+      "id": "memurlar-87416",
+      "title": "S&#xFC;leyman Demirel &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi ve Eleman&#x131; Al&#x131;m &#x130;lan&#x131;",
+      "institution": "S&#xFC;leyman Demirel",
+      "institutionCode": "SXFCLEY",
       "logo": "🏛️",
       "tier": "university",
       "category": "İdari & Büro",
@@ -1884,7 +2139,7 @@
       "dateRangeDisplay": "Ekim 2026 Alımı",
       "sourceId": "memurlar-net",
       "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87306/kapadokya-alan-baskanligi-15-surekli-isci-alacak.html",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87416/suleyman-demirel-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
       "qualificationCodes": [
         "4001"
       ],
@@ -1900,49 +2155,7 @@
       "featured": false,
       "isLive": true,
       "verifiedOfficial": true,
-      "description": "Kapadokya Alan personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
-      "id": "memurlar-87304",
-      "title": "K&#x131;y&#x131; Emniyeti 12 daimi i&#x15F;&#xE7;i alacak: 8&#x27;i tahlisiyeci",
-      "institution": "K&#x131;y&#x131; Emniyeti",
-      "institutionCode": "KX131Y",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87304/kiyi-emniyeti-12-daimi-isci-alacak-8-i-tahlisiyeci.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "K&#x131;y&#x131; Emniyeti personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+      "description": "S&#xFC;leyman Demirel personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
       "id": "memurlar-87415",
@@ -2027,256 +2240,6 @@
       "description": "Karamano&#x11F;lu Mehmetbey personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
-      "id": "memurlar-87413",
-      "title": "Mu&#x15F; Alparslan &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi ve Eleman&#x131; Al&#x131;m &#x130;lan&#x131;",
-      "institution": "Mu&#x15F; Alparslan",
-      "institutionCode": "MUX15F",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87413/mus-alparslan-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "Mu&#x15F; Alparslan personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
-      "id": "memurlar-87412",
-      "title": "&#x130;stanbul &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi ve Eleman&#x131; Al&#x131;m &#x130;lan&#x131;",
-      "institution": "&#x130;stanbul &#xDC;niversitesi",
-      "institutionCode": "X130STA",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87412/istanbul-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "&#x130;stanbul &#xDC;niversitesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
-      "id": "memurlar-87411",
-      "title": "Ege &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi ve Eleman&#x131; Al&#x131;m &#x130;lan&#x131;",
-      "institution": "Ege &#xDC;niversitesi",
-      "institutionCode": "EGEXDC",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87411/ege-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "Ege &#xDC;niversitesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
-      "id": "memurlar-87410",
-      "title": "Bilecik &#x15E;eyh Edebali &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi Al&#x131;m &#x130;lan&#x131;",
-      "institution": "Bilecik &#x15E;eyh",
-      "institutionCode": "BILECIK",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Bilecik"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87410/bilecik-seyh-edebali-universitesi-ogretim-uyesi-alim-ilani.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "Bilecik &#x15E;eyh personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
-      "id": "memurlar-87409",
-      "title": "Aksaray &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi Al&#x131;m &#x130;lan&#x131;",
-      "institution": "Aksaray &#xDC;niversitesi",
-      "institutionCode": "AKSARAY",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Aksaray"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87409/aksaray-universitesi-ogretim-uyesi-alim-ilani.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "Aksaray &#xDC;niversitesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
-      "id": "memurlar-87408",
-      "title": "Akdeniz &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi Al&#x131;m &#x130;lan&#x131;",
-      "institution": "Akdeniz &#xDC;niversitesi",
-      "institutionCode": "AKDENIZ",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87408/akdeniz-universitesi-ogretim-uyesi-alim-ilani.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "Akdeniz &#xDC;niversitesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
       "id": "memurlar-87407",
       "title": "Ankara Hac&#x131; Bayram Veli &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi Al&#x131;m &#x130;lan&#x131;",
       "institution": "Ankara Hac&#x131;",
@@ -2316,174 +2279,6 @@
       "isLive": true,
       "verifiedOfficial": true,
       "description": "Ankara Hac&#x131; personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
-      "id": "memurlar-87406",
-      "title": "B&#xFC;lent Ecevit &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi ve Eleman&#x131; Al&#x131;m &#x130;lan&#x131;",
-      "institution": "B&#xFC;lent Ecevit",
-      "institutionCode": "BXFCLEN",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87406/bulent-ecevit-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "B&#xFC;lent Ecevit personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
-      "id": "memurlar-87405",
-      "title": "Trakya &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi ve Eleman&#x131; Al&#x131;m &#x130;lan&#x131;",
-      "institution": "Trakya &#xDC;niversitesi",
-      "institutionCode": "TRAKYAX",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87405/trakya-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "Trakya &#xDC;niversitesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
-      "id": "memurlar-87404",
-      "title": "Recep Tayyip Erdo&#x11F;an &#xDC;niversitesi 1 S&#xF6;zle&#x15F;meli Personel Alacak",
-      "institution": "Recep Tayyip",
-      "institutionCode": "RECEPTAYY",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87404/recep-tayyip-erdogan-universitesi-1-sozlesmeli-personel-alacak.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "Recep Tayyip personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
-      "id": "memurlar-87301",
-      "title": "Devlet Ar&#x15F;ivleri Ba&#x15F;kanl&#x131;&#x11F;&#x131; 30 s&#xF6;zle&#x15F;meli personel alacak",
-      "institution": "Devlet Ar&#x15F;ivleri",
-      "institutionCode": "DEVLETAR",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87301/devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "Devlet Ar&#x15F;ivleri personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
       "id": "memurlar-87346",
@@ -2528,13 +2323,13 @@
       "description": "Sivas Buruciye personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
-      "id": "memurlar-87338",
-      "title": "Bitlis Mutki Belediyesi Personel Ltd. &#x15E;ti. 1 Daimi &#x130;&#x15F;&#xE7;i Alacak",
-      "institution": "Bitlis Mutki Belediyesi",
-      "institutionCode": "BITLISMUT",
-      "logo": "🏢",
+      "id": "memurlar-87404",
+      "title": "Recep Tayyip Erdo&#x11F;an &#xDC;niversitesi 1 S&#xF6;zle&#x15F;meli Personel Alacak",
+      "institution": "Recep Tayyip",
+      "institutionCode": "RECEPTAYY",
+      "logo": "🏛️",
       "tier": "university",
-      "category": "Belediye & Yerel Yönetim",
+      "category": "İdari & Büro",
       "quota": 1,
       "educationLevel": "Lisans",
       "kpssScoreTypes": [
@@ -2543,14 +2338,15 @@
       "minScore": 70,
       "contractType": "4/B Sözleşmeli",
       "cities": [
-        "Bitlis"
+        "Ankara",
+        "İstanbul"
       ],
       "publishDate": "2026-10-10",
       "deadline": "2026-10-28",
       "dateRangeDisplay": "Ekim 2026 Alımı",
       "sourceId": "memurlar-net",
       "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87338/bitlis-mutki-belediyesi-personel-ltd-sti-1-daimi-i-sci-alacak.html",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87404/recep-tayyip-erdogan-universitesi-1-sozlesmeli-personel-alacak.html",
       "qualificationCodes": [
         "4001"
       ],
@@ -2566,7 +2362,7 @@
       "featured": false,
       "isLive": true,
       "verifiedOfficial": true,
-      "description": "Bitlis Mutki Belediyesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+      "description": "Recep Tayyip personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
       "id": "memurlar-87396",
@@ -2651,47 +2447,6 @@
       "isLive": true,
       "verifiedOfficial": true,
       "description": "U&#x15F;ak &#xDC;niversitesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
-    },
-    {
-      "id": "memurlar-87387",
-      "title": "Hakkari &#xDC;niversitesi 1 S&#xF6;zle&#x15F;meli Canl&#x131; Model Alacak",
-      "institution": "Hakkari &#xDC;niversitesi",
-      "institutionCode": "HAKKARI",
-      "logo": "🏛️",
-      "tier": "university",
-      "category": "İdari & Büro",
-      "quota": 1,
-      "educationLevel": "Lisans",
-      "kpssScoreTypes": [
-        "KPSS P3"
-      ],
-      "minScore": 70,
-      "contractType": "4/B Sözleşmeli",
-      "cities": [
-        "Hakkari"
-      ],
-      "publishDate": "2026-10-10",
-      "deadline": "2026-10-28",
-      "dateRangeDisplay": "Ekim 2026 Alımı",
-      "sourceId": "memurlar-net",
-      "sourceName": "Memurlar.net İlan",
-      "sourceUrl": "https://ilan.memurlar.net/ilan/87387/hakkari-universitesi-1-sozlesmeli-canli-model-alacak.html",
-      "qualificationCodes": [
-        "4001"
-      ],
-      "requiredDepartments": [
-        "Lisans Mezuniyeti",
-        "İlgili Bölümler"
-      ],
-      "specialConditions": [
-        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
-        "KPSS asgari taban puanı: 70"
-      ],
-      "status": "Aktif",
-      "featured": false,
-      "isLive": true,
-      "verifiedOfficial": true,
-      "description": "Hakkari &#xDC;niversitesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
       "id": "memurlar-87386",
