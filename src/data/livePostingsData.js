@@ -1,9 +1,9 @@
-// Otomatik oluşturulan canlı veri deposu (Sync: 2027-01-01T12:28:48.847Z)
+// Otomatik oluşturulan canlı veri deposu (Sync: 2027-01-01T22:03:26.969Z)
 export const LIVE_POSTINGS_DATA = {
-  "timestamp": "2027-01-01T12:28:48.836Z",
-  "lastUpdatedFormatted": "1 Ocak 2027 12:28 (Canlı Veri Akışı)",
-  "totalCount": 255,
-  "universityCount": 255,
+  "timestamp": "2027-01-01T22:03:26.956Z",
+  "lastUpdatedFormatted": "1 Ocak 2027 22:03 (Canlı Veri Akışı)",
+  "totalCount": 256,
+  "universityCount": 256,
   "liseCount": 0,
   "sources": {
     "sbb": {
@@ -14,7 +14,7 @@ export const LIVE_POSTINGS_DATA = {
     },
     "memurlar": {
       "name": "Memurlar.net KPSS & Kamu (12 Kategori)",
-      "count": 37,
+      "count": 38,
       "status": "ONLINE",
       "url": "https://ilan.memurlar.net/"
     },
@@ -2362,6 +2362,48 @@ export const LIVE_POSTINGS_DATA = {
       "isLive": true,
       "verifiedOfficial": true,
       "description": "Bing&#xF6;l &#xDC;niversitesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
+    },
+    {
+      "id": "memurlar-87486",
+      "title": "Akdeniz &#xDC;niversitesi &#xD6;&#x11F;retim &#xDC;yesi ve Eleman&#x131; Al&#x131;m &#x130;lan&#x131;",
+      "institution": "Akdeniz &#xDC;niversitesi",
+      "institutionCode": "AKDENIZ",
+      "logo": "🏛️",
+      "tier": "university",
+      "category": "İdari & Büro",
+      "quota": 1,
+      "educationLevel": "Lisans",
+      "kpssScoreTypes": [
+        "KPSS P3"
+      ],
+      "minScore": 70,
+      "contractType": "4/B Sözleşmeli",
+      "cities": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "publishDate": "2026-10-10",
+      "deadline": "2026-10-28",
+      "dateRangeDisplay": "Ekim 2026 Alımı",
+      "sourceId": "memurlar-net",
+      "sourceName": "Memurlar.net İlan",
+      "sourceUrl": "https://ilan.memurlar.net/ilan/87486/akdeniz-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "qualificationCodes": [
+        "4001"
+      ],
+      "requiredDepartments": [
+        "Lisans Mezuniyeti",
+        "İlgili Bölümler"
+      ],
+      "specialConditions": [
+        "İlan metninde yer alan öğrenim ve KPSS şartlarını taşımak",
+        "KPSS asgari taban puanı: 70"
+      ],
+      "status": "Aktif",
+      "featured": false,
+      "isLive": true,
+      "verifiedOfficial": true,
+      "description": "Akdeniz &#xDC;niversitesi personel alım ilanı Memurlar.net üzerinde yayımlanmıştır."
     },
     {
       "id": "memurlar-87532",
